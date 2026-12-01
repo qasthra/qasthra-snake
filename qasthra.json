@@ -1,0 +1,16 @@
+{
+  "github": "https://qasthra.github.io/qasthra-snake/",
+  "version": 1,
+  "category": "World",
+  "privacy": "public",
+  "labels": ["snake", "game", "arcade"],
+  "access": null,
+  "properties": [
+    {
+      "coordinates": ["X=1", "Y=1", "Z=1"],
+      "title": "Snake",
+      "description": "A small snake game. Swipe or use the arrow keys, eat, grow and avoid the walls.",
+      "authors": ["@y0zqno"]
+    }
+  ]
+}
