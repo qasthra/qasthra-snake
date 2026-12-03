@@ -4,7 +4,6 @@
   "category": "World",
   "privacy": "public",
   "labels": ["snake", "game", "arcade"],
-  "access": null,
   "properties": [
     {
       "coordinates": ["X=1", "Y=1", "Z=1"],
