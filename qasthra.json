@@ -1,6 +1,6 @@
 {
   "github": "https://qasthra.github.io/qasthra-snake/",
-  "version": 1,
+  "version": 2,
   "category": "World",
   "privacy": "public",
   "labels": ["snake", "game", "arcade"],
